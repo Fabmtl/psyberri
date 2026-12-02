@@ -1,0 +1,12 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Titre X-Large",
+	"slug": "heading-x-large",
+	"blockTypes": [ "core/heading" ],
+	"styles": {
+		"typography": {
+			"fontSize": "var(--wp--preset--font-size--x-large)"
+		}
+	}
+}

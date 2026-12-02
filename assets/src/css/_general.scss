@@ -1,0 +1,90 @@
+html,
+body {
+    // font-size: 14px;
+//   position: relative;
+    // @media screen and (min-width: 680px) and (max-width: 1024px) {
+    //     // font-size: 16px;
+    //     font-size: clamp(0.875rem, 0.628rem + 0.581vi, 1rem) !important;
+    // }
+
+    @media screen and (min-width: 1024px) {
+        // font-size: 16px;
+        font-size: 16px !important;
+    }
+
+    @media screen and (min-width: 1512px) and (max-width: 1920px) {
+        font-size: clamp(1rem, 0.768rem + 0.245vi, 1.063rem) !important;
+    }
+    // @media screen and (min-width: 2500px) {
+    //     // font-size: 16px;
+    //     font-size: 20px !important;
+    // }
+  
+}
+:root :where(main >.is-layout-constrained) > * {
+    margin-block-start: 0;
+    margin-block-end: 0;
+}
+:where( body.psyberri .wp-site-blocks) > * {
+    margin-block-start: var(--wp--preset--spacing--0);
+    margin-block-end: 0;
+}
+.wp-block-ollie-mega-menu__menu-container .menu-container__close-button {
+    top: var(--wp--preset--spacing--10, 1rem);
+    right: var(--wp--preset--spacing--10, 1rem);
+  }
+  .wp-block-cover:has(.wp-block-ollie-mega-menu__toggle[aria-expanded="true"]) {
+    overflow: visible;
+  }
+footer.site-footer.wp-block-template-part {
+    margin-block-start: 0 !important;
+    margin-top: 0 !important;
+}
+
+body.equipe-template,
+body.page-id-1552 {
+    footer.site-footer {
+        .has-primary-background-color {
+            background-color: var(--wp--preset--color--olive) !important;
+        }
+
+    }
+}
+
+.breadcrumb_last {
+    font-weight: 700 !important;
+    color:var(--wp--preset--color--base) !important;
+}
+.psyberri .is-position-sticky {
+    top: var(--wp--preset--spacing--50) !important;
+}
+
+.wp-block-post-excerpt__more-link {
+    padding: 0.25rem 1rem;
+    border: 1px solid var(--wp--preset--color--secondary);
+    color: var(--wp--preset--color--secondary);
+    font-size: 0.675rem;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    &:hover {
+        background-color: var(--wp--preset--color--secondary);
+        color: var(--wp--preset--color--contrast);
+    }
+}
+
+body.psyberri-blog-paged {
+    #featured-publication {
+        display: none;
+    }
+}
+
+.wp-block-query-pagination-numbers {
+    .page-numbers{
+        // color: var(--wp--preset--color--anthracite);
+
+        &.current {
+            font-weight: 700;
+            cursor: default;
+            color: var(--wp--preset--color--anthracite);
+        }
+    }
+}

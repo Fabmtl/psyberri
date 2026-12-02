@@ -1,0 +1,17 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Puces et filets",
+	"slug": "puces-filets",
+	"blockTypes": [ "core/list" ],
+	"styles": {
+		"border": {
+			"color": "var(--wp--preset--color--bleu-glacier)"
+		},
+		"spacing": {
+			"padding": {
+				"left": "0"
+			}
+		}
+	}
+}

@@ -1,0 +1,404 @@
+/* ================================================
+  FAQ
+  Ultimate FAQ + accordéon details
+  ================================================ */
+
+$faq-radius: 0.5rem;
+$faq-gap: 1rem;
+$faq-pad-y: var(--wp--preset--spacing--10); //1.15rem;
+$faq-pad-x: var(--wp--preset--spacing--20); //1.35rem;
+$faq-icon-size: 0.45rem;
+$faq-icon-gap: 0.9rem;
+$faq-max: 64rem;
+
+.faq-section {
+	max-width: $faq-max;
+	margin-inline: auto;
+	width: 100%;
+}
+
+.faq-heading {
+	margin: 0 0 1.75rem;
+	text-align: center;
+	font-family: var(--wp--preset--font-family--trirong);
+	font-weight: 400;
+	color: var(--wp--preset--color--primary);
+}
+
+@mixin faq-chevron($open: false, $color: var(--wp--preset--color--primary)) {
+	content: "";
+	display: block;
+	flex: none;
+	width: $faq-icon-size;
+	height: $faq-icon-size;
+	margin-top: 0.35em;
+	border-right: 2px solid $color;
+	border-bottom: 2px solid $color;
+	@if $open {
+		transform: rotate(45deg) translate(-1px, -1px);
+	} @else {
+		transform: rotate(-45deg);
+	}
+	transition: transform 0.2s ease;
+}
+
+@mixin faq-card {
+	margin: 0;
+	padding: 0;
+	border: 1px solid color-mix(in srgb, var(--wp--preset--color--primary) 42%, white);
+	border-radius: $faq-radius;
+	background: var(--wp--preset--color--contrast);
+	box-sizing: border-box;
+}
+
+/* --- Ultimate FAQ ------------------------------------------------ */
+
+.ewd-ufaq-faq-list {
+	max-width: $faq-max;
+	margin-inline: auto;
+	width: 100%;
+}
+
+.ewd-ufaq-faqs {
+	display: flex;
+	flex-direction: column;
+	gap: $faq-gap;
+}
+
+.ewd-ufaq-faq-div.ewd-ufaq-faq-div {
+	@include faq-card;
+	clear: both;
+	overflow: hidden;
+}
+
+.ewd-ufaq-faq-title {
+	margin: 0;
+
+	a.ewd-ufaq-post-margin,
+	a.ewd-ufaq-post-margin:visited,
+	a.ewd-ufaq-post-margin:hover,
+	a.ewd-ufaq-post-margin:focus {
+		display: flex;
+		align-items: flex-start;
+		gap: $faq-icon-gap;
+		padding: $faq-pad-y $faq-pad-x;
+		color: var(--wp--preset--color--anthracite);
+		text-decoration: none;
+		box-shadow: none;
+	}
+
+	div.ewd-ufaq-post-margin-symbol {
+		float: none;
+		width: 0.85rem;
+		height: auto;
+		margin: 0;
+		padding: 0;
+		border: 0;
+		line-height: 1;
+		color: var(--wp--preset--color--primary);
+
+		&::before {
+			@include faq-chevron(false);
+		}
+
+		span {
+			position: absolute;
+			width: 1px;
+			height: 1px;
+			padding: 0;
+			margin: -1px;
+			overflow: hidden;
+			clip: rect(0, 0, 0, 0);
+			white-space: nowrap;
+			border: 0;
+			font-size: 0;
+		}
+	}
+
+	.ewd-ufaq-faq-title-text {
+		float: none;
+		width: auto;
+		flex: 1 1 auto;
+	}
+
+	h1,
+	h2,
+	h3,
+	h4,
+	h5,
+	h6 {
+		display: block;
+		margin: 0 !important;
+		font-family: var(--wp--preset--font-family--trirong);
+		font-size: var(--wp--preset--font-size--large);
+		font-weight: 400;
+		line-height: 1.2;
+		color: var(--wp--preset--color--bleu-ardoise);
+	}
+
+	.ewd-ufaq-clear {
+		display: none;
+	}
+}
+
+.ewd-ufaq-faq-div.ewd-ufaq-post-active .ewd-ufaq-faq-title {
+	div.ewd-ufaq-post-margin-symbol::before {
+		@include faq-chevron(true);
+	}
+}
+
+.ewd-ufaq-faq-body {
+	padding: 0 $faq-pad-x calc(#{$faq-pad-y} + 0.15rem);
+	padding-left: calc(#{$faq-pad-x} + 0.85rem + #{$faq-icon-gap});
+}
+
+.ewd-ufaq-faq-post {
+	font-family: var(--wp--preset--font-family--ar-one-sans);
+	font-size: var(--wp--preset--font-size--small);
+	line-height: 1.55;
+	color: color-mix(in srgb, var(--wp--preset--color--anthracite) 72%, white);
+
+	p {
+		margin: 0 0 0.6em;
+
+		&:last-child {
+			margin-bottom: 0;
+		}
+	}
+
+	a {
+		color: var(--wp--preset--color--primary);
+		text-decoration: none;
+
+		&:hover,
+		&:focus {
+			text-decoration: underline;
+		}
+	}
+}
+
+.ewd-ufaq-faq-categories,
+.ewd-ufaq-faq-tags,
+.ewd-ufaq-social-links,
+.ewd-ufaq-permalink,
+.ewd-ufaq-author-date,
+.ewd-ufaq-back-to-top {
+	display: none;
+}
+
+/* --- Accordéon details (legacy) --------------------------------- */
+
+.psyberri-accordeon {
+	@include faq-card;
+	padding: $faq-pad-y $faq-pad-x;
+	margin: 0 0 $faq-gap;
+
+	summary {
+		display: flex;
+		align-items: flex-start;
+		gap: $faq-icon-gap;
+		margin: 0;
+		padding: 0;
+		font-family: var(--wp--preset--font-family--ar-one-sans);
+		font-size: var(--wp--preset--font-size--medium);
+		font-weight: 500;
+		line-height: 1.45;
+		color: var(--wp--preset--color--anthracite);
+		border-bottom: 0;
+		cursor: pointer;
+		list-style: none;
+
+		&::-webkit-details-marker,
+		&::marker {
+			display: none;
+			content: "";
+		}
+
+		&::before {
+			@include faq-chevron(false);
+		}
+	}
+
+	&[open] summary::before {
+		@include faq-chevron(true);
+	}
+
+	.wp-block-group,
+	p {
+		margin-top: 0.75rem;
+		margin-left: calc(0.85rem + #{$faq-icon-gap});
+		font-size: var(--wp--preset--font-size--small);
+		color: color-mix(in srgb, var(--wp--preset--color--anthracite) 72%, white);
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.ewd-ufaq-faq-title div.ewd-ufaq-post-margin-symbol::before,
+	.psyberri-accordeon summary::before {
+		transition: none;
+	}
+}
+
+/* --- Accordeons problematiques --------------------------------- */
+
+#accordeons-problematiques {
+	$chevron: var(--wp--preset--color--secondary);
+	$ink: var(--wp--preset--color--anthracite);
+	$line: var(--wp--preset--color--gris-chaud);
+	$pad: var(--wp--preset--spacing--30);
+
+	.ewd-ufaq-faq-list {
+		max-width: none;
+		margin-inline: 0;
+		width: 100%;
+	}
+
+	.ewd-ufaq-faqs {
+		gap: 0;
+	}
+
+	.ewd-ufaq-faq-div.ewd-ufaq-faq-div {
+		border: 0;
+		border-bottom: 1px solid $line;
+		border-radius: 0;
+		background: transparent;
+		overflow: hidden;
+		transition: background-color 0.2s ease;
+
+		&.ewd-ufaq-post-active {
+			background: var(--wp--preset--color--contrast);
+		}
+	}
+
+	.ewd-ufaq-faq-title {
+		a.ewd-ufaq-post-margin,
+		a.ewd-ufaq-post-margin:visited,
+		a.ewd-ufaq-post-margin:hover,
+		a.ewd-ufaq-post-margin:focus {
+			padding: var(--wp--preset--spacing--20) 0;
+			color: $ink;
+		}
+
+		div.ewd-ufaq-post-margin-symbol {
+			color: $chevron;
+
+			&::before {
+				@include faq-chevron(false, $chevron);
+			}
+		}
+
+		h1,
+		h2,
+		h3,
+		h4,
+		h5,
+		h6 {
+			font-family: var(--wp--preset--font-family--trirong);
+			font-size: var(--wp--preset--font-size--large);
+			font-weight: 500;
+			line-height: 1.25;
+			color: $ink;
+		}
+	}
+
+	.ewd-ufaq-faq-div.ewd-ufaq-post-active .ewd-ufaq-faq-title {
+		a.ewd-ufaq-post-margin,
+		a.ewd-ufaq-post-margin:visited,
+		a.ewd-ufaq-post-margin:hover,
+		a.ewd-ufaq-post-margin:focus {
+			padding: $pad $pad var(--wp--preset--spacing--10);
+		}
+
+		div.ewd-ufaq-post-margin-symbol::before {
+			@include faq-chevron(true, $chevron);
+		}
+	}
+
+	.ewd-ufaq-faq-body {
+		padding: 0 $pad $pad;
+		padding-left: calc(#{$pad} + 0.85rem + #{$faq-icon-gap});
+	}
+
+	.ewd-ufaq-faq-post {
+		font-size: var(--wp--preset--font-size--medium);
+		color: $ink;
+
+		a {
+			display: inline-flex;
+			align-items: center;
+			gap: 0.45em;
+			margin-top: 0.35em;
+			color: $chevron;
+			font-weight: 600;
+			text-transform: lowercase;
+
+			&:hover,
+			&:focus {
+				text-decoration: none;
+				color: var(--wp--preset--color--brun-profond);
+			}
+
+			&::after {
+				content: "";
+				display: block;
+				width: 0.32rem;
+				height: 0.32rem;
+				border-right: 2px solid currentColor;
+				border-bottom: 2px solid currentColor;
+				transform: rotate(-45deg);
+			}
+		}
+	}
+
+	.psyberri-accordeon {
+		border: 0;
+		border-bottom: 1px solid $line;
+		border-radius: 0;
+		background: transparent;
+		padding: var(--wp--preset--spacing--20) 0;
+		margin: 0;
+		transition: background-color 0.2s ease, padding 0.2s ease;
+
+		summary {
+			font-family: var(--wp--preset--font-family--trirong);
+			font-size: var(--wp--preset--font-size--large);
+			font-weight: 500;
+			color: $ink;
+
+			&::before {
+				@include faq-chevron(false, $chevron);
+			}
+		}
+
+		&[open] {
+			background: var(--wp--preset--color--contrast);
+			padding: $pad;
+
+			summary::before {
+				@include faq-chevron(true, $chevron);
+			}
+		}
+
+		.wp-block-group,
+		p {
+			color: $ink;
+			font-size: var(--wp--preset--font-size--medium);
+		}
+
+		.en-savoir-plus {
+			p,
+			a {
+				color: $chevron;
+				font-weight: 600;
+				text-transform: lowercase;
+			}
+		}
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	#accordeons-problematiques .ewd-ufaq-faq-div.ewd-ufaq-faq-div,
+	#accordeons-problematiques .psyberri-accordeon {
+		transition: none;
+	}
+}

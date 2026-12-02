@@ -1,0 +1,20 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Contrast Foret",
+	"slug": "btn-contrast-foret",
+	"blockTypes": [ "core/button" ],
+	"styles": {
+		"css": "transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;",
+		"color": {
+			"background": "var(--wp--preset--color--foret)",
+			"text": "var(--wp--preset--color--contrast)"
+		},
+		":hover": {
+			"color": {
+				"background": "var(--wp--preset--color--contrast)",
+				"text": "var(--wp--preset--color--foret)"
+			}
+		}
+	}
+}

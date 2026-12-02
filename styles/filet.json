@@ -1,0 +1,10 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Filet vertical",
+	"slug": "filet",
+	"blockTypes": [ "core/columns" ],
+	"styles": {
+		"css": "text-align: inherit"
+	}
+}

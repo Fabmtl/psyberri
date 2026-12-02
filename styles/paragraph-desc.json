@@ -1,0 +1,13 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Desc Paragraphe",
+	"slug": "paragraph-desc",
+	"blockTypes": [ "core/paragraph","core/list-item", "core/list" ],
+	"styles": {
+        "typography": {
+            "fontSize":"0.938rem",
+            "lineHeight":"130%"
+    }
+}
+}

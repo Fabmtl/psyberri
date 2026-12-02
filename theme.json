@@ -1,0 +1,694 @@
+{
+    "version": 3,
+    "$schema": "https://schemas.wp.org/trunk/theme.json",
+    "settings": {
+        "appearanceTools": true,
+        "color": {
+            "defaultGradients": false,
+            "defaultDuotone": false,
+            "customGradient": false,
+            "customDuotone": false,
+            "palette": [
+                {
+                    "slug": "base",
+                    "color": "#262626",
+                    "name": "Base"
+                },
+                {
+                    "slug": "contrast",
+                    "color": "#ffffff",
+                    "name": "Contrast"
+                },
+                {
+                    "slug": "primary",
+                    "color": "#5D8BC2",
+                    "name": "Primary"
+                },
+                {
+                    "slug": "secondary",
+                    "color": "#B08968",
+                    "name": "Secondary"
+                },
+                {
+                    "slug": "blush-peche",
+                    "color": "#e8d5c4",
+                    "name": "Blush Pêche"
+                },
+                {
+                    "slug": "camel",
+                    "color": "#b08968",
+                    "name": "Camel"
+                },
+                {
+                    "slug": "brun-profond",
+                    "color": "#5c3a21",
+                    "name": "Brun Profond"
+                },
+                {
+                    "slug": "chocolat",
+                    "color": "#3d2b1f",
+                    "name": "Chocolat"
+                },
+                {
+                    "slug": "bleu-glacier-ultra-light",
+                    "color": "#F8FAFB",
+                    "name": "Bleu Glacier Ultra Light"
+                },
+                {
+                    "slug": "bleu-glacier-light",
+                    "color": "#F2F6F8",
+                    "name": "Bleu Glacier Light"
+                },
+                {
+                    "slug": "bleu-glacier",
+                    "color": "#c5d5e0",
+                    "name": "Bleu Glacier"
+                },
+                {
+                    "slug": "denim-doux",
+                    "color": "#7fa3b8",
+                    "name": "Denim Doux"
+                },
+                {
+                    "slug": "bleu-ardoise",
+                    "color": "#4a6878",
+                    "name": "Bleu Ardoise"
+                },
+                {
+                    "slug": "sauge-pale",
+                    "color": "#d4ddd5",
+                    "name": "Sauge Pâle"
+                },
+                {
+                    "slug": "olive-light",
+                    "color": "#F0F2ED",
+                    "name": "Olive Light"
+                },
+                {
+                    "slug": "olive",
+                    "color": "#6b7f4a",
+                    "name": "Olive"
+                },
+                {
+                    "slug": "foret",
+                    "color": "#3a4a2e",
+                    "name": "Forêt"
+                },
+                {
+                    "slug": "blanc-casse-light",
+                    "color": "#FAF8F4",
+                    "name": "Blanc Cassé Light"
+                },
+                {
+                    "slug": "blanc-casse",
+                    "color": "#f4f0eb",
+                    "name": "Blanc Cassé"
+                },
+                {
+                    "slug": "creme",
+                    "color": "#f2ede8",
+                    "name": "Crème"
+                },
+                {
+                    "slug": "gris-chaud",
+                    "color": "#cec5ba",
+                    "name": "Gris Chaud"
+                },
+                {
+                    "slug": "taupe",
+                    "color": "#b5a898",
+                    "name": "Taupe"
+                },
+                {
+                    "slug": "anthracite",
+                    "color": "#4a4540",
+                    "name": "Anthracite"
+                },
+                {
+                    "slug": "transparent",
+                    "color": "transparent",
+                    "name": "Transparent"
+                }
+            ],
+            "gradients": [
+                {
+                    "slug": "primary-white",
+                    "gradient": "linear-gradient(#5d8bc2 49.9%,#fff 50%)",
+                    "name": "Primary color to white"
+                },
+                {
+                    "slug": "white-primary",
+                    "gradient": "linear-gradient(#fff 49.9%,#5d8bc2 50%)",
+                    "name": "Horizontal white to Primary color"
+                }
+            ],
+            "duotone": [
+                {
+                    "colors": ["#a67b5b", "#5d8bc2"],
+                    "slug": "secondary-primary",
+                    "name": "Secondary and primary"
+                },
+                {
+                    "colors": ["#5d8bc2", "#ffffff"],
+                    "slug": "primary-contrast",
+                    "name": "Primary and Contrast"
+                }
+            ]
+        },
+        "layout": {
+            "contentSize": "78.125rem",
+            "wideSize": "94rem"
+        },
+        "dimensions": {
+            "aspectRatio": true,
+            "defaultAspectRatios": true,
+            "aspectRatios": [
+                {
+                    "slug": "22-25",
+                    "name": "Vert - 22:25",
+                    "ratio": "22/25"
+                },
+                {
+                    "slug": "506-674",
+                    "name": "Vert - 506:674",
+                    "ratio": "506/674"
+                },
+                {
+                    "slug": "657-420",
+                    "name": "Horizontal - 657:420",
+                    "ratio": "657/420"
+                },
+                {
+                    "slug": "432-255",
+                    "name": "Publication - 432:255",
+                    "ratio": "432/255"
+                },
+                {
+                    "slug": "133-101",
+                    "name": "Equipe vignette - 133:101",
+                    "ratio": "133/101"
+                },
+                {
+                    "slug": "750-530",
+                    "name": "Publication hero - 750:530",
+                    "ratio": "750/530"
+                }
+            ]
+        },
+        "spacing": {
+            "defaultSpacingSizes": false,
+            "units": ["rem", "px", "em", "vh", "vw", "%", "ch"],
+            "spacingSizes": [
+                { "slug": "5", "name": ".5rem", "size": ".5rem" },
+                { "slug": "075", "name": ".75rem", "size": ".75rem" },
+                { "slug": "10", "name": "1rem", "size": "1rem" },
+                { "slug": "20", "name": "1.5rem", "size": "1.5rem" },
+                {
+                    "slug": "30",
+                    "name": "2rem-32px",
+                    "size": "clamp(1.25rem, 0.979rem + 1.667vi, 2rem)"
+                },
+                {
+                    "slug": "40",
+                    "name": "3rem-48px",
+                    "size": "clamp(1.35rem, -0.063rem + 5vi, 3rem)"
+                },
+                {
+                    "slug": "50",
+                    "name": "4rem-64px",
+                    "size": "clamp(1.5rem, -1.104rem + 8.333vi, 4rem)"
+                },
+                {
+                    "slug": "60",
+                    "name": "5rem-80px",
+                    "size": "clamp(1.5rem, -2.146rem + 11.667vi, 5rem)"
+                },
+                {
+                    "slug": "70",
+                    "name": "6rem-96px",
+                    "size": "clamp(2.25rem, 0.974rem + 7.853vi, 6rem)"
+                },
+                {
+                    "slug": "80",
+                    "name": "7rem-112px",
+                    "size": "clamp(2.25rem, 0.634rem + 9.948vi, 7rem)"
+                },
+                {
+                    "slug": "90",
+                    "name": "8rem-128px",
+                    "size": "clamp(2.625rem, 0.796rem + 11.257vi, 8rem)"
+                },
+                {
+                    "slug": "100",
+                    "name": "10rem-160px",
+                    "size": "clamp(2.875rem, 0.45rem + 14.921vi, 10rem)"
+                }
+            ]
+        },
+        "typography": {
+            "dropCap": true,
+            "fluid": true,
+            "fontFamilies": [
+                {
+                    "fontFamily": "\"AR One Sans\", sans-serif",
+                    "name": "AR One Sans",
+                    "slug": "ar-one-sans",
+                    "fontFace": [
+                        {
+                            "fontFamily": "AR One Sans",
+                            "fontWeight": "400",
+                            "fontStyle": "normal",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/ar-one-sans/ar-one-sans-v6-latin-regular.woff2"
+                            ]
+                        },
+                        {
+                            "fontFamily": "AR One Sans",
+                            "fontWeight": "500",
+                            "fontStyle": "normal",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/ar-one-sans/ar-one-sans-v6-latin-500.woff2"
+                            ]
+                        },
+                        {
+                            "fontFamily": "AR One Sans",
+                            "fontWeight": "600",
+                            "fontStyle": "normal",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/ar-one-sans/ar-one-sans-v6-latin-600.woff2"
+                            ]
+                        },
+                        {
+                            "fontFamily": "AR One Sans",
+                            "fontWeight": "700",
+                            "fontStyle": "normal",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/ar-one-sans/ar-one-sans-v6-latin-700.woff2"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "fontFamily": "Trirong, serif",
+                    "name": "Trirong",
+                    "slug": "trirong",
+                    "fontFace": [
+                        {
+                            "fontFamily": "Trirong",
+                            "fontWeight": "100",
+                            "fontStyle": "normal",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/trirong/trirong-v17-latin-100.woff2"
+                            ]
+                        },
+                        {
+                            "fontFamily": "Trirong",
+                            "fontWeight": "100",
+                            "fontStyle": "italic",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/trirong/trirong-v17-latin-100italic.woff2"
+                            ]
+                        },
+                        {
+                            "fontFamily": "Trirong",
+                            "fontWeight": "200",
+                            "fontStyle": "normal",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/trirong/trirong-v17-latin-200.woff2"
+                            ]
+                        },
+                        {
+                            "fontFamily": "Trirong",
+                            "fontWeight": "200",
+                            "fontStyle": "italic",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/trirong/trirong-v17-latin-200italic.woff2"
+                            ]
+                        },
+                        {
+                            "fontFamily": "Trirong",
+                            "fontWeight": "300",
+                            "fontStyle": "normal",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/trirong/trirong-v17-latin-300.woff2"
+                            ]
+                        },
+                        {
+                            "fontFamily": "Trirong",
+                            "fontWeight": "300",
+                            "fontStyle": "italic",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/trirong/trirong-v17-latin-300italic.woff2"
+                            ]
+                        },
+                        {
+                            "fontFamily": "Trirong",
+                            "fontWeight": "400",
+                            "fontStyle": "normal",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/trirong/trirong-v17-latin-regular.woff2"
+                            ]
+                        },
+                        {
+                            "fontFamily": "Trirong",
+                            "fontWeight": "400",
+                            "fontStyle": "italic",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/trirong/trirong-v17-latin-italic.woff2"
+                            ]
+                        },
+                        {
+                            "fontFamily": "Trirong",
+                            "fontWeight": "500",
+                            "fontStyle": "normal",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/trirong/trirong-v17-latin-500.woff2"
+                            ]
+                        },
+                        {
+                            "fontFamily": "Trirong",
+                            "fontWeight": "500",
+                            "fontStyle": "italic",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/trirong/trirong-v17-latin-500italic.woff2"
+                            ]
+                        },
+                        {
+                            "fontFamily": "Trirong",
+                            "fontWeight": "600",
+                            "fontStyle": "normal",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/trirong/trirong-v17-latin-600.woff2"
+                            ]
+                        },
+                        {
+                            "fontFamily": "Trirong",
+                            "fontWeight": "600",
+                            "fontStyle": "italic",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/trirong/trirong-v17-latin-600italic.woff2"
+                            ]
+                        },
+                        {
+                            "fontFamily": "Trirong",
+                            "fontWeight": "700",
+                            "fontStyle": "normal",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/trirong/trirong-v17-latin-700.woff2"
+                            ]
+                        },
+                        {
+                            "fontFamily": "Trirong",
+                            "fontWeight": "700",
+                            "fontStyle": "italic",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/trirong/trirong-v17-latin-700italic.woff2"
+                            ]
+                        },
+                        {
+                            "fontFamily": "Trirong",
+                            "fontWeight": "800",
+                            "fontStyle": "normal",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/trirong/trirong-v17-latin-800.woff2"
+                            ]
+                        },
+                        {
+                            "fontFamily": "Trirong",
+                            "fontWeight": "800",
+                            "fontStyle": "italic",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/trirong/trirong-v17-latin-800italic.woff2"
+                            ]
+                        },
+                        {
+                            "fontFamily": "Trirong",
+                            "fontWeight": "900",
+                            "fontStyle": "normal",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/trirong/trirong-v17-latin-900.woff2"
+                            ]
+                        },
+                        {
+                            "fontFamily": "Trirong",
+                            "fontWeight": "900",
+                            "fontStyle": "italic",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/trirong/trirong-v17-latin-900italic.woff2"
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "defaultFontSizes": false,
+            "fontSizes": [
+                {
+                    "slug": "xx-small",
+                    "size": "0.625rem",
+                    "name": "XXS",
+                    "fluid": false
+                },
+                {
+                    "slug": "x-small",
+                    "size": "0.75rem",
+                    "name": "XS",
+                    "fluid": false
+                },
+                {
+                    "slug": "small",
+                    "size": "0.875rem",
+                    "name": "Small",
+                    "fluid": false
+                },
+                {
+                    "slug": "medium",
+                    "size": "1rem",
+                    "name": "Medium",
+                    "fluid": false
+                },
+                {
+                    "slug": "large",
+                    "size": "1.25rem",
+                    "name": "Large",
+                    "fluid": {
+                        "min": "1.0625rem",
+                        "max": "1.25rem"
+                    }
+                },
+                {
+                    "slug": "x-large",
+                    "size": "1.5rem",
+                    "name": "XL",
+                    "fluid": {
+                        "min": "1.25rem",
+                        "max": "1.5rem"
+                    }
+                },
+                {
+                    "slug": "xx-large",
+                    "size": "2.125rem",
+                    "name": "XXL",
+                    "fluid": {
+                        "min": "1.5rem",
+                        "max": "2.125rem"
+                    }
+                },
+                {
+                    "slug": "xxx-large",
+                    "size": "3.125rem",
+                    "name": "XXXL",
+                    "fluid": {
+                        "min": "1.875rem",
+                        "max": "3.125rem"
+                    }
+                }
+            ]
+        },
+        "useRootPaddingAwareAlignments": true
+    },
+    "styles": {
+        "blocks": {
+            "core/image": {
+                "border": {
+                    "radius": "10px"
+                }
+            },
+            "core/post-excerpt": {
+                "typography": {
+                    "fontSize": "var(--wp--preset--font-size--small)",
+                    "lineHeight": "1.07"
+                }
+            },
+            "core/paragraph": {
+                "typography": {
+                    "lineHeight": "1.38"
+                },
+                "spacing": {
+                    "margin": {
+                        "top": "1lh"
+                    }
+                }
+            },
+            "core/buttons": {
+                "spacing": {
+                    "blockGap": "var(--wp--preset--spacing--20)"
+                }
+            },
+            "core/button": {
+                "css": "transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;",
+                "typography": {
+                    "fontSize": "var(--wp--preset--font-size--medium)",
+                    "fontFamily": "var(--wp--preset--font-family--ar-one-sans)",
+                    "fontWeight": "500",
+                    "lineHeight": "110%"
+                },
+                "color": {
+                    "background": "var(--wp--preset--color--primary)",
+                    "text": "var(--wp--preset--color--contrast)"
+                },
+
+                ":hover": {
+                    "color": {
+                        "background": "var(--wp--preset--color--contrast)",
+                        "text": "var(--wp--preset--color--primary)"
+                    },
+                    "border": {
+                        "color": "var(--wp--preset--color--primary)",
+                        "style": "solid",
+                        "width": "1px"
+                    }
+                },
+                ":focus": {
+                    "color": {
+                        "background": "var(--wp--preset--color--contrast)",
+                        "text": "var(--wp--preset--color--primary)"
+                    },
+                    "border": {
+                        "color": "var(--wp--preset--color--primary)",
+                        "style": "solid",
+                        "width": "1px"
+                    }
+                },
+                "border": {
+                    "radius": "6px",
+                    "color": "var(--wp--preset--color--primary)",
+                    "style": "solid",
+                    "width": "1px"
+                },
+                "spacing": {
+                    "padding": {
+                        "top": "clamp(0.75rem, 0.258rem + 2.188vi, 1.188rem)",
+                        "bottom": "clamp(0.75rem, 0.258rem + 2.188vi, 1.188rem)",
+                        "left": "clamp(1.313rem, 0.117rem + 5.313vi, 2.375rem)",
+                        "right": "clamp(1.313rem, 0.117rem + 5.313vi, 2.375rem)"
+                    }
+                }
+            },
+            "core/list": {
+                "spacing": {
+                    "padding": {
+                        "left": "1em"
+                    }
+                }
+            },
+            "core/list-item": {
+                "css":"&::marker{color: currentColor;}",
+                "typography": {
+                    "fontSize": "var(--wp--preset--font-size--medium)",
+                    "fontFamily": "var(--wp--preset--font-family--ar-one-sans)"
+                },
+                "spacing": {
+                    "padding": {
+                        "bottom": "var(--wp--preset--spacing--5)"
+                        
+                    }
+                }
+            }
+        },
+        "color": {
+            "background": "var(--wp--preset--color--contrast)",
+            "text": "var(--wp--preset--color--base)"
+        },
+        "elements": {
+            "link": {
+                "color": {
+                    "text": "var(--wp--preset--color--base)"
+                },
+                "typography": {
+                    "textDecoration": "none"
+                }
+            },
+            "heading": {
+                "typography": {
+                    "fontSize": "var(--wp--preset--font-size--xxx-large)",
+                    "fontFamily": "var(--wp--preset--font-family--trirong)",
+                    "fontWeight": "300",
+                    "lineHeight": "107%"
+                }
+            },
+            "h3": {
+                "typography": {
+                    "fontSize": "var(--wp--preset--font-size--large)"
+                }
+            }
+        },
+        "spacing": {
+            "blockGap": "var(--wp--preset--spacing--30)",
+            "padding": {
+                "right": "var(--wp--preset--spacing--50)",
+                "left": "var(--wp--preset--spacing--50)"
+            }
+        },
+        "typography": {
+            "fontSize": "var(--wp--preset--font-size--medium)",
+            "fontFamily": "var(--wp--preset--font-family--ar-one-sans)",
+            "lineHeight": "1.38"
+        }
+    },
+    "templateParts": [
+        {
+            "name": "header",
+            "title": "Header",
+            "area": "header"
+        },
+        {
+            "name": "footer",
+            "title": "Footer",
+            "area": "footer"
+        }
+    ],
+    "customTemplates": [
+        {
+            "name": "no-title",
+            "title": "No title",
+            "postTypes": ["post", "page"]
+        },
+        {
+            "name": "no-title-equipe",
+            "title": "No title equipe",
+            "postTypes": ["equipe"]
+        }
+    ]
+}

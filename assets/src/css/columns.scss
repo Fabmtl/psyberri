@@ -1,0 +1,32 @@
+.wp-block-columns.is-style-filet {
+	> .wp-block-column:not(:first-child) {
+		position: relative;
+
+		&::before {
+			content: "";
+			position: absolute;
+			inset-block: 0;
+			inset-inline-start: calc(-0.5 * var(--filet-gap, var(--wp--style--block-gap, 2em)));
+			width: 1px;
+			background-color: var(--wp--preset--color--bleu-glacier);
+			pointer-events: none;
+		}
+	}
+}
+
+@media screen and (max-width: 781px) {
+	.wp-block-columns.is-style-filet:not(.is-not-stacked-on-mobile) > .wp-block-column::before {
+		content: none;
+	}
+	
+}
+
+@media screen and (max-width: 821px) {
+	.colonnes-quand {
+		flex-direction: column;
+		.wp-block-column.is-vertically-aligned-bottom, .wp-block-column.is-vertically-aligned-center, .wp-block-column.is-vertically-aligned-top {
+			width: auto !important;
+		}
+	}
+}
+

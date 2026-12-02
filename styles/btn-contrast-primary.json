@@ -1,0 +1,20 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Contrast Primary",
+	"slug": "btn-contrast-primary",
+	"blockTypes": [ "core/button" ],
+	"styles": {
+		"css": "transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;",
+		"color": {
+			"background": "var(--wp--preset--color--contrast)",
+			"text": "var(--wp--preset--color--primary)"
+		},
+		":hover": {
+			"color": {
+				"background": "var(--wp--preset--color--primary)",
+				"text": "var(--wp--preset--color--contrast)"
+			}
+		}
+	}
+}

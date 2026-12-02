@@ -1,0 +1,29 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Link bio",
+	"slug": "btn-link-bio",
+	"blockTypes": [ "core/button" ],
+	"styles": {
+		"css":"transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;",
+        "color":{
+			"background": "var(--wp--preset--color--contrast)",
+			"text": "var(--wp--preset--color--base)"
+		},
+		"typography": {
+			"fontSize": "var(--wp--preset--font-size--x-small)"
+		},
+		"border": {
+			"radius": "5px",
+			"color": "var(--wp--preset--color--olive)",
+			"style": "solid",
+			"width": "1px"
+		},
+		"spacing": {
+			"padding": "10px"
+		}
+		
+	
+    }
+}
+
