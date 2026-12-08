@@ -71,7 +71,7 @@ $faq-max: 64rem;
 	overflow: hidden;
 }
 
-.ewd-ufaq-faq-title {
+div.ewd-ufaq-faq-title {
 	margin: 0;
 
 	a.ewd-ufaq-post-margin,
@@ -96,7 +96,7 @@ $faq-max: 64rem;
 		border: 0;
 		line-height: 1;
 		color: var(--wp--preset--color--primary);
-
+	
 		&::before {
 			@include faq-chevron(false);
 		}
@@ -112,6 +112,7 @@ $faq-max: 64rem;
 			white-space: nowrap;
 			border: 0;
 			font-size: 0;
+			visibility: hidden;
 		}
 	}
 

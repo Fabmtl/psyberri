@@ -30,40 +30,27 @@ function psyberri_styles()
 		[],
 		wp_get_theme()->get('Version')
 	);
-	wp_enqueue_script(
-		'gsap',
-		'https://cdn.jsdelivr.net/npm/gsap@latest/dist/gsap.min.js',
-		[],
-		null,
-		true
-	);
-	wp_enqueue_script(
-		'lenis',
-		'https://cdn.jsdelivr.net/npm/@studio-freight/lenis@latest/bundled/lenis.min.js',
-		[],
-		null,
-		true
-	);
-	wp_enqueue_script(
-		'scrolltrigger',
-		'https://cdn.jsdelivr.net/npm/gsap@latest/dist/ScrollTrigger.min.js',
-		['gsap'],
-		null,
-		true
-	);
+	// GSAP, ScrollTrigger et Lenis retirés : aucune animation ne les utilise (voir app.js).
+	// Pour les réactiver, les héberger localement à une version fixe dans assets/, avec 'strategy' => 'defer'.
 	$app_js = get_theme_file_path('assets/build/js/app-min.js');
 	wp_enqueue_script(
 		'psyberri-app',
 		get_theme_file_uri('assets/build/js/app-min.js'),
-		['gsap', 'scrolltrigger', 'lenis'],
+		[],
 		file_exists($app_js) ? (string) filemtime($app_js) : wp_get_theme()->get('Version'),
-		true
+		[
+			'in_footer' => true,
+			'strategy'  => 'defer',
+		]
 	);
 
 }
 add_action('wp_enqueue_scripts', 'psyberri_styles');
 
 // require_once get_theme_file_path('inc/publications-listing.php');
+
+// Verrou temporaire des connexions pendant les travaux (seul l'utilisateur 6 passe).
+require_once get_theme_file_path('inc/login-lock.php');
 
 function psyberri_register_custom_icons()
 {
