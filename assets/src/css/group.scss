@@ -73,6 +73,8 @@ SERVICES SECTION
   ================================================= */
 .media-text-psyberri-figure img {
     aspect-ratio: var(--wp--preset--aspect-ratio--16-9) !important;
+    object-position: top !important;
+    // aspect-ratio: 1 !important;
 }
 @media screen and (min-width: 1024px) {
     .media-text-psyberri {
@@ -97,6 +99,7 @@ SERVICES SECTION
     .media-text-psyberri-figure img {
         aspect-ratio: var(--wp--preset--aspect-ratio--22-25) !important;
         max-width: 434px;
+        object-position: center !important;
     }
 }
 /* ================================================
@@ -207,13 +210,13 @@ SERVICES SECTION
     }
 }
 
-@media screen and (min-width: 1024px) {
-    body.equipe-template {
-        .bio-membre-psyberri {
-            margin-top: -6rem !important;
-        }
-    }
-}
+// @media screen and (min-width: 1024px) {
+//     body.equipe-template {
+//         .bio-membre-psyberri {
+//             margin-top: -6rem !important;
+//         }
+//     }
+// }
 /* ================================================
   CARTE EQUIPE CAROUSEL
   ================================================= */
@@ -379,5 +382,34 @@ SERVICES SECTION
   @media screen and (min-width: 767px) {
     .featured-publication {
         grid-template-columns: 45% 1fr !important;
+    }
+  }
+
+  // Image : Safari ne résout pas height:100% dans un flex imbriqué dans un grid.
+  // La figure remplit la colonne via flex:1, l'image est posée en absolu.
+  .featured-publication > .wp-block-group:first-child {
+    align-items: stretch !important;
+  }
+
+  .featured-publication .wp-block-post-featured-image {
+    position: relative;
+    flex: 1 1 auto;
+    width: 100%;
+    height: auto !important;
+    margin: 0;
+    aspect-ratio: 3 / 2;
+
+    img {
+      position: absolute;
+      inset: 0;
+      width: 100% !important;
+      height: 100% !important;
+      object-fit: cover;
+    }
+  }
+
+  @media screen and (min-width: 767px) {
+    .featured-publication .wp-block-post-featured-image {
+      aspect-ratio: auto;
     }
   }

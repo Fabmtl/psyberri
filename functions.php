@@ -52,6 +52,12 @@ add_action('wp_enqueue_scripts', 'psyberri_styles');
 // Verrou temporaire des connexions pendant les travaux (seul l'utilisateur 6 passe).
 require_once get_theme_file_path('inc/login-lock.php');
 
+// Mega menu Ollie : directive watch incompatible avec WP 7.2 (voir le fichier).
+require_once get_theme_file_path('inc/ollie-mega-menu-compat.php');
+
+// Couleurs du hero des articles, choisies dans l'édition de chaque article (champs ACF).
+require_once get_theme_file_path('inc/article-hero-colors.php');
+
 function psyberri_register_custom_icons()
 {
 	wp_enqueue_script(
@@ -311,6 +317,12 @@ function psyberri_blog_listing_is_paged()
  */
 function psyberri_body_class($classes)
 {
+	if ( is_singular() ) {
+		$title = get_the_title( get_queried_object_id() );
+		if ( $title ) {
+			$classes[] = 'page-title-' . strtolower( sanitize_html_class( $title ) );
+		}
+	}
 	$classes[] = 'psyberri';
 
 	if (!is_admin() && psyberri_blog_listing_is_paged()) {

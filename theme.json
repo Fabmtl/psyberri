@@ -247,7 +247,11 @@
         },
         "typography": {
             "dropCap": true,
-            "fluid": true,
+            "fluid": {
+                "minFontSize": "14px",
+                "maxViewportWidth": "1280px",
+                "minViewportWidth": "320px"
+            },
             "fontFamilies": [
                 {
                     "fontFamily": "\"AR One Sans\", sans-serif",
@@ -520,7 +524,7 @@
                     "size": "3.125rem",
                     "name": "XXXL",
                     "fluid": {
-                        "min": "1.875rem",
+                        "min": "1.575rem",
                         "max": "3.125rem"
                     }
                 }
