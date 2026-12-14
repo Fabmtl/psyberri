@@ -24,7 +24,11 @@ $faq-max: 64rem;
 	font-weight: 400;
 	color: var(--wp--preset--color--primary);
 }
-
+.ewd-ufaq-faq-category-inner  {
+	& > div:not(:last-child) {
+		margin: 0 0 .75rem !important;
+	}
+}
 @mixin faq-chevron($open: false, $color: var(--wp--preset--color--primary)) {
 	content: "";
 	display: block;
